@@ -97,15 +97,7 @@ Các chức năng chính của hệ thống:
   <img src="setup/anh6.png">
 </p>
 
-### Biểu đồ xếp hạng nhân viên
-<p align="center">
-  <img src="setup/anh8.png">
-  <br>
-  <img src="setup/anh9.png">
-</p>
 
-
----
 
 ## 📰 4. Poster
 <p align="center">
@@ -128,7 +120,7 @@ Clone project vào thư mục Odoo:
 
 ```bash
 cd ~/odoo-fitdnu/
-git clone https://github.com/MinnKaa/TTDN-16-02-N7.git
+git clone https://github.com/Manh311/quan-ly-khach-hang-va-ho-so1.git
 ```
 
 ---
@@ -147,15 +139,14 @@ Cấu hình Gemini API Key trong phần cài đặt của trợ lý ảo.
 
 ## 6. Thành viên nhóm
 
-1. Vũ Đức Minh
+1. Trần Đông Đức
 2. Phùng Xuân Đức
 3. Đỗ Quốc Việt
 
 ---
 
 ## 7. Nguồn tham khảo
-[1] yukiharadev, **TTDN-15-05-N2**, GitHub.  
-https://github.com/yukiharadev/TTDN-15-05-N2 
+
 
 ---
 
