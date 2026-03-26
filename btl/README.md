@@ -140,8 +140,8 @@ Cấu hình Gemini API Key trong phần cài đặt của trợ lý ảo.
 ## 6. Thành viên nhóm
 
 1. Trần Đông Đức
-2. Phùng Xuân Đức
-3. Đỗ Quốc Việt
+2. Nguyễn Đức Mạnh
+3. Lê Trung Kiên
 
 ---
 
